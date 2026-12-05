@@ -15,21 +15,38 @@
                     "name": "California State University",
                     "deploma": "Bachelor of Arts",
                     "start": "2011/09",
-                    "end": "2014/05"
+                    "end": "2014/05",
+                    "details": "Completed a Bachelor of Arts, building on my associate degree and broadening my foundation in communication, research and problem solving.",
+                    "skills": [
+                        "Bachelor of Arts"
+                    ]
                 },
                 {
                     "id": 2,
                     "name": "Fullerton College",
                     "deploma": "Associate of Arts",
                     "start": "2008/01",
-                    "end": "2011/08"
+                    "end": "2011/08",
+                    "details": "Earned an Associate of Arts, completing general education coursework before transferring to a four-year university.",
+                    "skills": [
+                        "Associate of Arts"
+                    ]
                 },
                 {
                     "id": 1,
                     "name": "North County Community College District",
                     "deploma": "Web Design & Graphics",
                     "start": "2007/04",
-                    "end": "2007/08"
+                    "end": "2007/08",
+                    "details": "A focused program in web design and graphics that started my path into building for the web.",
+                    "highlights": [
+                        "Web page design and layout",
+                        "Graphic design fundamentals"
+                    ],
+                    "skills": [
+                        "Web design",
+                        "Graphics"
+                    ]
                 }
             ],
             "experience": [
@@ -38,35 +55,94 @@
                     "name": "Tax Reduction Company, LLC",
                     "position": "Manager of Development",
                     "start": "2016/08",
-                    "end": "Present"
+                    "end": "Present",
+                    "details": "Leads web development, overseeing the company's sites, marketing funnels and internal tools from planning through launch and ongoing maintenance.",
+                    "highlights": [
+                        "Plan and prioritize development work across company web properties",
+                        "Build and maintain marketing sites, landing pages and order flows",
+                        "Develop internal tools that support day-to-day operations"
+                    ],
+                    "skills": [
+                        "Laravel",
+                        "PHP",
+                        "WordPress",
+                        "JavaScript",
+                        "MySQL"
+                    ]
                 },
                 {
                     "id": 4,
                     "name": "Turn-keys System, LLC",
                     "position": "Full-stack Developer",
                     "start": "2016/08",
-                    "end": "2023/06"
+                    "end": "2023/06",
+                    "details": "Worked across the full stack, building and maintaining web applications from database to front end.",
+                    "highlights": [
+                        "Built features end to end, from back-end logic to user interface",
+                        "Maintained and improved existing applications",
+                        "Worked with stakeholders to turn requirements into working software"
+                    ],
+                    "skills": [
+                        "PHP",
+                        "Laravel",
+                        "JavaScript",
+                        "MySQL"
+                    ]
                 },
                 {
                     "id": 3,
                     "name": "US Newspaper, Inc.",
                     "position": "Web Developer",
                     "start": "2014/12",
-                    "end": "2016/07"
+                    "end": "2016/07",
+                    "details": "Built and maintained web pages and site features for a news publisher, keeping content fast, readable and up to date.",
+                    "highlights": [
+                        "Developed and updated site templates and features",
+                        "Supported publishing workflows on the web",
+                        "Improved page layouts across devices"
+                    ],
+                    "skills": [
+                        "HTML",
+                        "CSS",
+                        "JavaScript",
+                        "WordPress"
+                    ]
                 },
                 {
                     "id": 2,
                     "name": "Raeken, Inc.",
                     "position": "Frontend Developer",
                     "start": "2014/01",
-                    "end": "2015/12"
+                    "end": "2015/12",
+                    "details": "Focused on the front end, turning designs into responsive, accessible interfaces.",
+                    "highlights": [
+                        "Converted design mockups into responsive pages",
+                        "Built reusable UI components",
+                        "Worked closely with designers and back-end developers"
+                    ],
+                    "skills": [
+                        "HTML5",
+                        "CSS3",
+                        "JavaScript",
+                        "Bootstrap"
+                    ]
                 },
                 {
                     "id": 1,
                     "name": "Link4 Corporation",
                     "position": "Web Developer",
                     "start": "2013/07",
-                    "end": "2013/12"
+                    "end": "2013/12",
+                    "details": "An early web development role building and updating websites, where I sharpened the fundamentals I still use today.",
+                    "highlights": [
+                        "Built and updated website pages",
+                        "Fixed layout and cross-browser issues"
+                    ],
+                    "skills": [
+                        "HTML",
+                        "CSS",
+                        "JavaScript"
+                    ]
                 }
             ],
             "certificates": [
@@ -74,19 +150,36 @@
                     "id": 3,
                     "company": "FreeCodeCamp",
                     "deploma": "Frontend Bootcamp",
-                    "date": "2019/08"
+                    "date": "2019/08",
+                    "details": "Completed freeCodeCamp's front-end curriculum, working through hands-on projects in modern HTML, CSS and JavaScript.",
+                    "skills": [
+                        "HTML",
+                        "CSS",
+                        "JavaScript",
+                        "Responsive design"
+                    ]
                 },
                 {
                     "id": 2,
                     "company": "Google, Inc.",
                     "deploma": "Google Tag Manager",
-                    "date": "2018/12"
+                    "date": "2018/12",
+                    "details": "Google's training on Tag Manager: setting up tags, triggers and variables to manage site analytics and marketing tracking without code changes.",
+                    "skills": [
+                        "Google Tag Manager",
+                        "Analytics"
+                    ]
                 },
                 {
                     "id": 1,
                     "company": "Code School",
                     "deploma": "Shaping Up With Angular",
-                    "date": "2017/01"
+                    "date": "2017/01",
+                    "details": "Code School's introductory AngularJS course, covering directives, controllers, modules and building single-page interfaces.",
+                    "skills": [
+                        "AngularJS",
+                        "JavaScript"
+                    ]
                 }
             ],
             "contact": {
