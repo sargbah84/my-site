@@ -8,7 +8,7 @@ const Tools = ({ data }) => (
     <div className="container px-md-0 px-4 position-relative">
       <div className="row align-items-center">
         <div className="col-md-7 order-md-1 order-2">
-          <div className="tool-grid">
+          <div className="tool-grid reveal">
             {data.tools.map((tool) => (
               <div className="tool-item" key={tool.id} title={tool.name}>
                 <ToolIcon name={tool.icon} />
@@ -18,7 +18,7 @@ const Tools = ({ data }) => (
           </div>
         </div>
 
-        <div className="col-md-5 order-md-2 order-1 mb-4 mb-md-0">
+        <div className="col-md-5 order-md-2 order-1 mb-4 mb-md-0 reveal">
           <div className="heading-stack heading-stack-right">
             <span className="section-ghost" aria-hidden="true">
               tools i

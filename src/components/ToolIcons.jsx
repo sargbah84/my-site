@@ -7,6 +7,9 @@ import {
   SiJavascript,
   SiLaravel,
   SiExpress,
+  SiPhp,
+  SiWordpress,
+  SiGit,
 } from 'react-icons/si';
 
 // Official brand marks from the Simple Icons set, tinted with each brand's
@@ -53,6 +56,9 @@ const TOOLS = {
   javascript: { Icon: SiJavascript, color: '#F7DF1E' },
   laravel: { Icon: SiLaravel, color: '#FF2D20' },
   express: { Icon: SiExpress, color: '#000000' },
+  php: { Icon: SiPhp, color: '#777BB4' },
+  wordpress: { Icon: SiWordpress, color: '#21759B' },
+  git: { Icon: SiGit, color: '#F05032' },
 };
 
 const ToolIcon = ({ name }) => {

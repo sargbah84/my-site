@@ -52,21 +52,57 @@ const Design = ({ accent }) => (
   </>
 );
 
-const LAYOUTS = { web: Browser, mobile: Mobile, design: Design };
+// Dashboard-style artwork for SaaS products: a sidebar and a bar chart on a
+// gradient in the product's brand colour.
+const Dashboard = ({ accent, title }) => (
+  <>
+    <defs>
+      <linearGradient id={`g-${accent.slice(1)}`} x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stopColor={accent} />
+        <stop offset="1" stopColor={accent} stopOpacity="0.72" />
+      </linearGradient>
+    </defs>
+    <rect x="0" y="0" width="200" height="150" fill={`url(#g-${accent.slice(1)})`} />
+    <rect x="14" y="16" width="30" height="118" rx="6" fill="#FFFFFF" opacity="0.18" />
+    {[26, 36, 46, 56].map((y) => (
+      <rect key={y} x="20" y={y} width="18" height="4" rx="2" fill="#FFFFFF" opacity="0.6" />
+    ))}
+    <rect x="52" y="16" width="134" height="118" rx="8" fill="#FFFFFF" />
+    <text x="62" y="34" fontSize="10" fontWeight="700" fill={accent} fontFamily="Poppins, sans-serif">
+      {title}
+    </text>
+    <g className="thumb-bars">
+      {[40, 65, 50, 80, 60, 90].map((h, i) => (
+        <rect
+          key={i}
+          x={62 + i * 19.5}
+          y={124 - h * 0.78}
+          width="15"
+          height={h * 0.78}
+          rx="2"
+          fill={accent}
+          opacity={i % 2 ? 0.35 : 1}
+        />
+      ))}
+    </g>
+  </>
+);
 
-const ProjectThumb = ({ category = 'web', id = 0, title = '' }) => {
-  const Layout = LAYOUTS[category] || Browser;
-  const accent = ACCENTS[id % ACCENTS.length];
+const LAYOUTS = { web: Browser, mobile: Mobile, design: Design, saas: Dashboard };
+
+const ProjectThumb = ({ category = 'web', id = 0, title = '', color, dashboard = false, fit = 'slice' }) => {
+  const Layout = dashboard ? Dashboard : LAYOUTS[category] || Browser;
+  const accent = color || ACCENTS[id % ACCENTS.length];
 
   return (
     <svg
       className="project-thumb"
       viewBox="0 0 200 150"
-      preserveAspectRatio="xMidYMid slice"
+      preserveAspectRatio={`xMidYMid ${fit}`}
       role="img"
       aria-label={title ? `${title} preview` : 'Project preview'}
     >
-      <Layout accent={accent} />
+      <Layout accent={accent} title={title} />
     </svg>
   );
 };
