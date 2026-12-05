@@ -36,8 +36,14 @@ const useTypewriter = (words, startDelay) => {
       timer = setTimeout(tick, deleting ? 40 : 80);
     };
 
-    timer = setTimeout(tick, startDelay);
-    return () => clearTimeout(timer);
+    // Start once the preloader has gone, so the first word is seen typed.
+    const begin = () => { timer = setTimeout(tick, startDelay); };
+    if (document.body.classList.contains('is-loaded')) begin();
+    else window.addEventListener('preloader:done', begin, { once: true });
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener('preloader:done', begin);
+    };
   }, [words, startDelay]);
 
   return text;
@@ -56,7 +62,7 @@ const Counter = ({ value }) => {
     }
     let frame;
     const io = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting) return;
+      if (!entry.isIntersecting || !document.body.classList.contains('is-loaded')) return;
       io.disconnect();
       const start = performance.now();
       const step = (now) => {
@@ -67,9 +73,13 @@ const Counter = ({ value }) => {
       frame = requestAnimationFrame(step);
     });
     io.observe(el);
+    // The observer may first fire while the preloader still covers the page.
+    const retry = () => { io.unobserve(el); io.observe(el); };
+    window.addEventListener('preloader:done', retry, { once: true });
     return () => {
       io.disconnect();
       cancelAnimationFrame(frame);
+      window.removeEventListener('preloader:done', retry);
     };
   }, [value]);
 
@@ -134,7 +144,7 @@ const FX = [
 const Header = ({ data }) => {
   const heroRef = useRef(null);
   const fxRefs = useRef([]);
-  const role = useTypewriter(data.roles || [data.position], 4200);
+  const role = useTypewriter(data.roles || [data.position], 2600);
 
   useEffect(() => {
     const onScroll = () => {

@@ -248,7 +248,8 @@
                         "Tax advisory"
                     ],
                     "url": "https://app.v2.unclekam.com",
-                    "thumb": "dashboard"
+                    "thumb": "dashboard",
+                    "screenshot": "uncle-kam"
                 },
                 {
                     "id": 2,
@@ -265,7 +266,8 @@
                         "AWS"
                     ],
                     "url": "https://seojama.com",
-                    "thumb": "dashboard"
+                    "thumb": "dashboard",
+                    "screenshot": "seojama"
                 },
                 {
                     "id": 3,
@@ -280,7 +282,8 @@
                         "Web design",
                         "Marketing"
                     ],
-                    "url": "https://terramarketgroup.com"
+                    "url": "https://terramarketgroup.com",
+                    "screenshot": "terra-market-group"
                 },
                 {
                     "id": 4,
@@ -297,7 +300,8 @@
                         "n8n"
                     ],
                     "url": "https://postigniter.com",
-                    "thumb": "dashboard"
+                    "thumb": "dashboard",
+                    "screenshot": "postigniter"
                 },
                 {
                     "id": 5,
@@ -314,7 +318,8 @@
                         "AWS S3"
                     ],
                     "url": "https://toppingafrica.com",
-                    "thumb": "dashboard"
+                    "thumb": "dashboard",
+                    "screenshot": "topping-africa"
                 },
                 {
                     "id": 6,
@@ -330,7 +335,8 @@
                         "AI"
                     ],
                     "url": "https://prismbible.app",
-                    "thumb": "dashboard"
+                    "thumb": "dashboard",
+                    "screenshot": "prismbible"
                 },
                 {
                     "id": 7,
@@ -343,7 +349,8 @@
                         "WordPress",
                         "PHP",
                         "CSS"
-                    ]
+                    ],
+                    "screenshot": "real-estate-money"
                 },
                 {
                     "id": 8,
@@ -357,7 +364,8 @@
                         "CSS",
                         "JavaScript",
                         "PHP"
-                    ]
+                    ],
+                    "screenshot": "profitgrabber"
                 },
                 {
                     "id": 9,
@@ -387,7 +395,8 @@
                         "PWA"
                     ],
                     "url": "https://hrjama.com",
-                    "thumb": "dashboard"
+                    "thumb": "dashboard",
+                    "screenshot": "hrjama"
                 },
                 {
                     "id": 11,
@@ -404,7 +413,8 @@
                         "Meta Ads API"
                     ],
                     "url": "https://clickjama.com",
-                    "thumb": "dashboard"
+                    "thumb": "dashboard",
+                    "screenshot": "clickjama"
                 },
                 {
                     "id": 12,
@@ -428,7 +438,8 @@
                     "stack": [
                         "WordPress",
                         "Laravel"
-                    ]
+                    ],
+                    "screenshot": "mtn-liberia-music-awards"
                 },
                 {
                     "id": 14,
@@ -440,7 +451,8 @@
                     "stack": [
                         "Laravel",
                         "React Native"
-                    ]
+                    ],
+                    "screenshot": "trueliberia"
                 },
                 {
                     "id": 15,
@@ -452,7 +464,8 @@
                     "stack": [
                         "React",
                         "MongoDB"
-                    ]
+                    ],
+                    "screenshot": "terra-cocoa"
                 },
                 {
                     "id": 16,

@@ -45,7 +45,7 @@ function App() {
   useReveal();
   return (
     <div className="App">
-      <Preloader />
+      <Preloader signature={data.signature} />
       <Nav data={data} />
       <Header data={data} />
       <About data={data} />
