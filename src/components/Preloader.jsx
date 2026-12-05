@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 
-const MIN_SHOW = 1400; // long enough for the ring and signature to draw
+const MIN_SHOW = 2100; // long enough for the ring and signature to finish drawing
 const MAX_WAIT = 5000; // never hold the page longer than this
 
 // Resolves once the page, its fonts and the hero photo have loaded.
