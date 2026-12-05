@@ -702,6 +702,12 @@ $hero-start: .15s;
 
 .timeline-item {
   position: relative;
+  display: block;
+  width: 100%;
+  text-align: left;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
   background: rgba(255, 255, 255, .07);
   border: 1px solid rgba(255, 255, 255, .1);
   border-radius: 14px;
@@ -734,6 +740,139 @@ $hero-start: .15s;
     font-size: 18px;
     font-weight: 600;
     margin: 3px 0;
+  }
+}
+
+.timeline-go {
+  float: right;
+  font-size: 14px;
+  margin-top: 4px;
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: .3s;
+
+  .timeline-item:hover &,
+  .timeline-item:focus-visible & {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+// Modal for an experience, education or certificate entry.
+.about-dialog {
+  border: 0;
+  border-radius: 20px;
+  padding: 0;
+  width: 100%;
+  max-width: min(540px, 92vw);
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .35);
+
+  &::backdrop {
+    background: rgba(8, 25, 80, .6);
+    backdrop-filter: blur(4px);
+  }
+
+  &[open] { animation: pop .35s cubic-bezier(.2, .9, .3, 1.2); }
+}
+
+.about-dialog-head {
+  position: relative;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 28px 70px 24px 26px;
+  background: $blue;
+  color: #fff;
+
+  small { color: #bcd0ff; font-size: 13px; }
+
+  h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 2px 0 0;
+  }
+
+  .project-dialog-close { top: 50%; transform: translateY(-50%); }
+}
+
+.about-dialog-icon {
+  width: 52px;
+  height: 52px;
+  flex: none;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .14);
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  color: $gold;
+}
+
+.about-dialog-body {
+  padding: 22px 26px 8px;
+  color: rgba($ink, .75);
+
+  h4 {
+    font: 600 14px $font1;
+    color: $ink;
+    margin: 18px 0 8px;
+  }
+
+  .project-tags { margin-top: 16px; }
+}
+
+.about-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  margin: 0;
+
+  div {
+    background: $surface;
+    border-radius: 12px;
+    padding: 10px 14px;
+  }
+
+  dt {
+    font: 600 11px $font2;
+    color: #8a97b8;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+  }
+
+  dd {
+    margin: 2px 0 0;
+    font: 600 15px $font1;
+    color: $ink;
+  }
+}
+
+.about-details { margin: 18px 0 0; }
+
+.about-highlights {
+  margin: 0;
+  padding-left: 1.1rem;
+
+  li { margin-bottom: 4px; }
+}
+
+.about-dialog-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 26px 20px;
+  margin-top: 14px;
+  border-top: 1px solid #edf0f8;
+  font-size: 13px;
+  color: #8a97b8;
+
+  button {
+    border: 0;
+    background: none;
+    color: $blue;
+    font: 600 14px $font1;
+    padding: 10px 4px;
+    min-height: 44px;
   }
 }
 
