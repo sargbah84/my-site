@@ -2,6 +2,13 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { FaArrowLeft, FaArrowRight, FaStar, FaXmark, FaArrowUpRightFromSquare } from 'react-icons/fa6';
 import ProjectThumb from './ProjectThumb';
 
+// Site screenshots, keyed by file name, bundled and fingerprinted by Vite.
+const SHOTS = Object.fromEntries(
+  Object.entries(
+    import.meta.glob('../img/projects/*.jpg', { eager: true, import: 'default' })
+  ).map(([path, url]) => [path.split('/').pop().replace('.jpg', ''), url])
+);
+
 const FILTERS = [
   { key: 'all', label: 'All' },
   { key: 'saas', label: 'SaaS' },
@@ -12,7 +19,24 @@ const FILTERS = [
 
 const GAP = 18;
 
-const Thumb = ({ project, fit }) => (
+// A real screenshot when there is one: a framed browser window whose page
+// scrolls down on hover. Otherwise the drawn placeholder.
+const Thumb = ({ project, fit }) => {
+  const src = project.screenshot && SHOTS[project.screenshot];
+  if (src) {
+    return (
+      <div className="shot">
+        <div className="shot-bar" aria-hidden="true"><i /><i /><i /></div>
+        <div className="shot-view">
+          <img src={src} alt={`${project.name} website`} loading="lazy" />
+        </div>
+      </div>
+    );
+  }
+  return <ProjectThumbFallback project={project} fit={fit} />;
+};
+
+const ProjectThumbFallback = ({ project, fit }) => (
   <ProjectThumb
     category={project.category}
     id={project.id}
@@ -193,7 +217,7 @@ const Portfolio = ({ data }) => {
           <>
             <div
               className="project-dialog-media"
-              style={{ background: open.thumb === 'dashboard' ? open.color : undefined }}
+              style={{ background: !open.screenshot && open.thumb === 'dashboard' ? open.color : undefined }}
             >
               <Thumb project={open} fit="meet" />
               <button type="button" className="project-dialog-close" aria-label="Close" onClick={() => dialogRef.current.close()}>
