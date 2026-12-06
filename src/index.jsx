@@ -7,6 +7,7 @@ import Portfolio from "./components/Portfolio";
 import Skills from "./components/Skills";
 import About from './components/About';
 import Tools from './components/Tools';
+import FreeTools from './components/FreeTools';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Data from './data.json';
@@ -52,6 +53,7 @@ function App() {
       <Skills data={data} />
       <Portfolio data={data} />
       <Tools data={data} />
+      <FreeTools data={data} />
       <Contact data={data} />
       <Footer data={data} />
     </div>

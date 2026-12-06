@@ -6,6 +6,7 @@ const LINKS = [
   { id: 'skills', label: 'Skills' },
   { id: 'portfolio', label: 'Portfolio' },
   { id: 'tools', label: 'Tools' },
+  { id: 'free-tools', label: 'Free Tools' },
   { id: 'contact', label: 'Contact' },
 ];
 

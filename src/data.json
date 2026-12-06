@@ -597,6 +597,152 @@
                         "SCSS"
                     ]
                 }
+            ],
+            "freeTools": [
+                {
+                    "id": 1,
+                    "platform": "postigniter",
+                    "name": "Carousel Generator",
+                    "icon": "layers",
+                    "desc": "Design carousel slides for Instagram, LinkedIn and Facebook, then export them as PNGs.",
+                    "url": "https://postigniter.com/tools/carousel-generator"
+                },
+                {
+                    "id": 2,
+                    "platform": "seojama",
+                    "name": "Schema Markup Generator",
+                    "icon": "code",
+                    "desc": "Generate copy-ready JSON-LD structured data for common page types.",
+                    "url": "https://seojama.com/tools/schema-generator"
+                },
+                {
+                    "id": 3,
+                    "platform": "terra",
+                    "name": "Marketing Calculators",
+                    "icon": "calc",
+                    "desc": "ROI, CPC, CPM, CTR and engagement rate calculators in one place.",
+                    "url": "https://www.terramarketgroup.com/tools/marketing-calculators"
+                },
+                {
+                    "id": 4,
+                    "platform": "postigniter",
+                    "name": "Image Caption Generator",
+                    "icon": "image",
+                    "desc": "Upload an image and get AI-written captions based on what it shows.",
+                    "url": "https://postigniter.com/tools/image-caption-generator"
+                },
+                {
+                    "id": 5,
+                    "platform": "seojama",
+                    "name": "Meta Tag Generator",
+                    "icon": "tags",
+                    "desc": "Write titles and descriptions with a live Google result preview and truncation warnings.",
+                    "url": "https://seojama.com/tools/meta-tag-generator"
+                },
+                {
+                    "id": 6,
+                    "platform": "terra",
+                    "name": "Email Subject Line Tester",
+                    "icon": "mail",
+                    "desc": "Score subject lines for length, spam words and deliverability.",
+                    "url": "https://www.terramarketgroup.com/tools/email-subject-line-tester"
+                },
+                {
+                    "id": 7,
+                    "platform": "postigniter",
+                    "name": "Post Hook Generator",
+                    "icon": "bolt",
+                    "desc": "Write scroll-stopping opening lines for any social platform.",
+                    "url": "https://postigniter.com/tools/post-hook-generator"
+                },
+                {
+                    "id": 8,
+                    "platform": "seojama",
+                    "name": "PageSpeed & Core Web Vitals",
+                    "icon": "gauge",
+                    "desc": "Run Google PageSpeed Insights and see Core Web Vitals for any URL.",
+                    "url": "https://seojama.com/tools/pagespeed"
+                },
+                {
+                    "id": 9,
+                    "platform": "terra",
+                    "name": "Ad Copy Length Checker",
+                    "icon": "ruler",
+                    "desc": "Check Google and Meta ad copy against each field’s character limit.",
+                    "url": "https://www.terramarketgroup.com/tools/ad-copy-length-checker"
+                },
+                {
+                    "id": 10,
+                    "platform": "postigniter",
+                    "name": "Content Repurposer",
+                    "icon": "recycle",
+                    "desc": "Turn one piece of content into ready-to-post versions for several platforms.",
+                    "url": "https://postigniter.com/tools/content-repurposer"
+                },
+                {
+                    "id": 11,
+                    "platform": "seojama",
+                    "name": "Broken Link Checker",
+                    "icon": "link",
+                    "desc": "Crawl a page and flag links that return 4xx or 5xx errors.",
+                    "url": "https://seojama.com/tools/broken-link-checker"
+                },
+                {
+                    "id": 12,
+                    "platform": "terra",
+                    "name": "Social Image Resizer",
+                    "icon": "crop",
+                    "desc": "Crop and resize images to the right dimensions for each social network.",
+                    "url": "https://www.terramarketgroup.com/tools/social-image-resizer"
+                },
+                {
+                    "id": 13,
+                    "platform": "postigniter",
+                    "name": "YouTube Video Analyzer",
+                    "icon": "youtube",
+                    "desc": "Analyze a video’s SEO, engagement and viral potential.",
+                    "url": "https://postigniter.com/tools/youtube/video-analyzer"
+                },
+                {
+                    "id": 14,
+                    "platform": "seojama",
+                    "name": "Open Graph Preview",
+                    "icon": "share",
+                    "desc": "See how a URL looks when shared on Facebook, X and LinkedIn.",
+                    "url": "https://seojama.com/tools/og-preview"
+                },
+                {
+                    "id": 15,
+                    "platform": "terra",
+                    "name": "QR Code Generator",
+                    "icon": "qr",
+                    "desc": "Create downloadable QR codes for any URL or text.",
+                    "url": "https://www.terramarketgroup.com/tools/qr-code-generator"
+                },
+                {
+                    "id": 16,
+                    "platform": "postigniter",
+                    "name": "Engagement Rate Calculator",
+                    "icon": "chart",
+                    "desc": "Calculate and benchmark engagement rate on any social platform.",
+                    "url": "https://postigniter.com/tools/engagement-rate-calculator"
+                },
+                {
+                    "id": 17,
+                    "platform": "seojama",
+                    "name": "Robots.txt Generator",
+                    "icon": "robot",
+                    "desc": "Build a robots.txt file and test whether a URL is blocked.",
+                    "url": "https://seojama.com/tools/robots-txt-generator"
+                },
+                {
+                    "id": 18,
+                    "platform": "terra",
+                    "name": "Favicon Generator",
+                    "icon": "star",
+                    "desc": "Turn a logo, letter or emoji into a complete favicon package.",
+                    "url": "https://www.terramarketgroup.com/tools/favicon-generator"
+                }
             ]
         }
     ]
